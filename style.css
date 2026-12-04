@@ -21,7 +21,9 @@ body {
     padding: 1rem 2rem;
     color: #FFFFFF;
 }
-
+.btn-primary{
+    background-color: #ff0000;
+}
 .badge {
     background-color: var(--accent);
     padding: 0.25rem 0.5rem;
