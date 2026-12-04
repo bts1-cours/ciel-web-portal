@@ -31,11 +31,12 @@ body {
 }
 
 .hero {
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background: linear-gradient(135deg, #0284C7, #0369A1);
     color: #FFFFFF;
     text-align: center;
-    padding: 3rem 1rem;
+    padding: 4rem 1.5rem;
 }
+
 
 .footer {
     text-align: center;
@@ -46,13 +47,15 @@ body {
 
 /* Mode sombre pour salle de supervision */
 body.dark-theme {
- background-color: #0F172A;
- color: #F8FAFC;
+    background-color: #0F172A;
+    color: #F8FAFC;
 }
+
 body.dark-theme .navbar {
- background-color: #020617;
- border-bottom: 2px solid var(--accent);
+    background-color: #020617;
+    border-bottom: 2px solid var(--accent);
 }
+
 body.dark-theme .hero {
- background: linear-gradient(135deg, #020617, #1E293B);
+    background: linear-gradient(135deg, #020617, #1E293B);
 }
