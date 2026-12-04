@@ -31,12 +31,11 @@ body {
 }
 
 .hero {
- background: linear-gradient(135deg, #0284C7, #0369A1);
+ background: linear-gradient(135deg, #0284C7, #02476d);
  color: #FFFFFF;
  text-align: center;
- padding: 3.5rem 1rem;
+ padding: 4rem 1rem;
 }
-
 
 .footer {
     text-align: center;
